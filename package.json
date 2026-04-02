@@ -1,23 +1,25 @@
 {
-  "name": "markdown-checkbox",
-  "version": "0.4.0",
-  "displayName": "Markdown Checkboxes",
-  "description": "Adds checkbox support to the built-in markdown preview",
+  "name": "persistent-markdown-checkboxes",
+  "version": "0.5.0",
+  "displayName": "Persistent Markdown Checkboxes",
+  "description": "Adds checkbox support to the built-in markdown preview — clicking a checkbox updates the source file",
   "keywords": [
     "markdown",
     "checkbox",
     "checkboxes",
     "github",
-    "task list"
+    "task list",
+    "persistent",
+    "toggle"
   ],
   "icon": "logo/logox128.png",
-  "publisher": "bierner",
+  "publisher": "thomasclague",
   "license": "MIT",
   "repository": {
-    "url": "https://github.com/mjbvz/vscode-markdown-checkboxes.git"
+    "url": "https://github.com/thomasclague/vscode-persistent-markdown-checkboxes.git"
   },
   "bugs": {
-    "url": "https://github.com/mjbvz/vscode-markdown-checkboxes/issues"
+    "url": "https://github.com/thomasclague/vscode-persistent-markdown-checkboxes/issues"
   },
   "engines": {
     "vscode": "^1.59.0"
@@ -33,6 +35,9 @@
     "markdown.markdownItPlugins": true,
     "markdown.previewStyles": [
       "checkboxes.css"
+    ],
+    "markdown.previewScripts": [
+      "./media/checkbox.js"
     ],
     "notebookRenderer": [
       {
@@ -71,7 +76,7 @@
     "watch": "webpack --watch --config ./build/webpack.config.js",
     "package": "webpack --mode production --config ./build/webpack.config.js",
     "lint": "eslint -c .eslintrc.js --ext .ts src",
-    "vscode:prepublish": "npm run package ; npm run package-web ; npm run build-notebook",
+    "vscode:prepublish": "npm run package && npm run package-web && npm run build-notebook",
     "watch-web": "webpack --watch --config ./build/web-extension.webpack.config.js",
     "package-web": "webpack --mode production --devtool hidden-source-map --config ./build/web-extension.webpack.config.js",
     "build-notebook": "node ./esbuild-notebook"

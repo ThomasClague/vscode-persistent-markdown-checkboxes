@@ -15,3 +15,9 @@ THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
 BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
 OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+This repository is a fork of [mjbvz/vscode-markdown-checkboxes](https://github.com/mjbvz/vscode-markdown-checkboxes)
+with the persistent checkbox toggle feature from [PR #26](https://github.com/mjbvz/vscode-markdown-checkboxes/pull/26)
+by [mglst](https://github.com/mglst). Modified and maintained for personal use by Thomas Clague.

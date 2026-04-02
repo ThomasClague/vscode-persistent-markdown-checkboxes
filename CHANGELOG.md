@@ -1,5 +1,9 @@
 # Change Log
 
+## 0.5.0 — April 2, 2026
+- **Persistent checkbox toggle**: Clicking a checkbox in the markdown preview now updates the source document. Based on [PR #26](https://github.com/mjbvz/vscode-markdown-checkboxes/pull/26) by [mglst](https://github.com/mglst).
+- Forked and rebranded for personal use.
+
 ## 0.4.0 - November 3, 2022
 - Enable checkboxes inside markdown cells in notebooks.
 
